@@ -1,0 +1,10 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+pydantic==2.11.5
+# Drop-in PyBullet fork with prebuilt wheels for modern Python runtimes.
+pybullet-arm64==3.2.8
+SQLAlchemy==2.0.41
+reportlab==4.4.1
+pytest==8.4.0
+httpx==0.28.1
+psutil==7.0.0

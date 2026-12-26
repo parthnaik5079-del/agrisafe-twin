@@ -1,0 +1,294 @@
+{
+  "scenarios": [
+    {
+      "scenario": "normal",
+      "steps": 960,
+      "final_speed_mps": 0.0,
+      "distance_m": 13.332,
+      "final_hitch_deg": [
+        0.014667402091905198
+      ],
+      "final_contacts": [
+        4,
+        3
+      ],
+      "stopped": true,
+      "braking_distance_m": 2.0,
+      "max_roll_deg": 0.0,
+      "max_articulation_deg": 0.01,
+      "max_wheel_slip": 1.0,
+      "wheel_lift_units": 1,
+      "safety_index": 75
+    },
+    {
+      "scenario": "two trailers",
+      "steps": 960,
+      "final_speed_mps": 0.0,
+      "distance_m": 12.875,
+      "final_hitch_deg": [
+        0.003056382672493027,
+        0.00037664648176564367
+      ],
+      "final_contacts": [
+        4,
+        4,
+        3
+      ],
+      "stopped": true,
+      "braking_distance_m": 1.96,
+      "max_roll_deg": 0.0,
+      "max_articulation_deg": 0.0,
+      "max_wheel_slip": 1.0,
+      "wheel_lift_units": 2,
+      "safety_index": 68
+    },
+    {
+      "scenario": "three trailers",
+      "steps": 960,
+      "final_speed_mps": 0.0,
+      "distance_m": 12.682,
+      "final_hitch_deg": [
+        0.0024830768882976952,
+        0.0004985555158001774,
+        0.0010105767481917646
+      ],
+      "final_contacts": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "stopped": true,
+      "braking_distance_m": 1.98,
+      "max_roll_deg": 0.0,
+      "max_articulation_deg": 0.0,
+      "max_wheel_slip": 1.0,
+      "wheel_lift_units": 2,
+      "safety_index": 70
+    },
+    {
+      "scenario": "downhill",
+      "steps": 960,
+      "final_speed_mps": 0.006,
+      "distance_m": 16.688,
+      "final_hitch_deg": [
+        0.0053330264801896435,
+        -0.0005837779441491942
+      ],
+      "final_contacts": [
+        4,
+        4,
+        2
+      ],
+      "stopped": true,
+      "braking_distance_m": 4.13,
+      "max_roll_deg": 0.0,
+      "max_articulation_deg": 0.01,
+      "max_wheel_slip": 1.0,
+      "wheel_lift_units": 2,
+      "safety_index": 62
+    },
+    {
+      "scenario": "emergency",
+      "steps": 960,
+      "final_speed_mps": 0.0,
+      "distance_m": 5.758,
+      "final_hitch_deg": [
+        0.013879200047290957
+      ],
+      "final_contacts": [
+        4,
+        3
+      ],
+      "stopped": true,
+      "braking_distance_m": 2.63,
+      "max_roll_deg": 0.0,
+      "max_articulation_deg": 0.01,
+      "max_wheel_slip": 1.0,
+      "wheel_lift_units": 1,
+      "safety_index": 75
+    },
+    {
+      "scenario": "uneven cargo",
+      "steps": 960,
+      "final_speed_mps": 0.0,
+      "distance_m": 13.398,
+      "final_hitch_deg": [
+        -0.2351693961956812
+      ],
+      "final_contacts": [
+        4,
+        2
+      ],
+      "stopped": true,
+      "braking_distance_m": 2.07,
+      "max_roll_deg": 0.0,
+      "max_articulation_deg": 0.24,
+      "max_wheel_slip": 1.0,
+      "wheel_lift_units": 1,
+      "safety_index": 69
+    },
+    {
+      "scenario": "curve",
+      "steps": 960,
+      "final_speed_mps": 0.0,
+      "distance_m": 13.108,
+      "final_hitch_deg": [
+        -20.488013415518193,
+        -11.449256378459259
+      ],
+      "final_contacts": [
+        4,
+        4,
+        3
+      ],
+      "stopped": true,
+      "braking_distance_m": 2.01,
+      "max_roll_deg": 0.0,
+      "max_articulation_deg": 20.49,
+      "max_wheel_slip": 1.031,
+      "wheel_lift_units": 3,
+      "safety_index": 53
+    },
+    {
+      "scenario": "dry",
+      "steps": 960,
+      "final_speed_mps": 0.0,
+      "distance_m": 13.332,
+      "final_hitch_deg": [
+        0.014667402091905198
+      ],
+      "final_contacts": [
+        4,
+        3
+      ],
+      "stopped": true,
+      "braking_distance_m": 2.0,
+      "max_roll_deg": 0.0,
+      "max_articulation_deg": 0.01,
+      "max_wheel_slip": 1.0,
+      "wheel_lift_units": 1,
+      "safety_index": 75
+    },
+    {
+      "scenario": "low friction",
+      "steps": 960,
+      "final_speed_mps": 0.0,
+      "distance_m": 14.899,
+      "final_hitch_deg": [
+        0.001434830592788776
+      ],
+      "final_contacts": [
+        4,
+        3
+      ],
+      "stopped": true,
+      "braking_distance_m": 3.65,
+      "max_roll_deg": 0.0,
+      "max_articulation_deg": 0.0,
+      "max_wheel_slip": 1.0,
+      "wheel_lift_units": 1,
+      "safety_index": 65
+    },
+    {
+      "scenario": "strategy tractor_only",
+      "steps": 960,
+      "final_speed_mps": 2.928,
+      "distance_m": 20.663,
+      "final_hitch_deg": [
+        0.0010337808626464911,
+        -8.048116112229157e-05
+      ],
+      "final_contacts": [
+        4,
+        4,
+        2
+      ],
+      "stopped": false,
+      "braking_distance_m": null,
+      "max_roll_deg": 0.0,
+      "max_articulation_deg": 0.0,
+      "max_wheel_slip": 1.0,
+      "wheel_lift_units": 2,
+      "safety_index": 68
+    },
+    {
+      "scenario": "strategy simultaneous",
+      "steps": 960,
+      "final_speed_mps": 0.004,
+      "distance_m": 16.998,
+      "final_hitch_deg": [
+        0.0008043124848813414,
+        -0.00011799920628834568
+      ],
+      "final_contacts": [
+        4,
+        4,
+        2
+      ],
+      "stopped": true,
+      "braking_distance_m": 4.74,
+      "max_roll_deg": 0.0,
+      "max_articulation_deg": 0.0,
+      "max_wheel_slip": 1.0,
+      "wheel_lift_units": 2,
+      "safety_index": 68
+    },
+    {
+      "scenario": "strategy proportional",
+      "steps": 960,
+      "final_speed_mps": 0.004,
+      "distance_m": 17.133,
+      "final_hitch_deg": [
+        0.00328355472824924,
+        -9.354420515854973e-05
+      ],
+      "final_contacts": [
+        4,
+        4,
+        2
+      ],
+      "stopped": true,
+      "braking_distance_m": 4.88,
+      "max_roll_deg": 0.0,
+      "max_articulation_deg": 0.0,
+      "max_wheel_slip": 1.0,
+      "wheel_lift_units": 2,
+      "safety_index": 68
+    },
+    {
+      "scenario": "strategy adaptive",
+      "steps": 960,
+      "final_speed_mps": 2.019,
+      "distance_m": 19.679,
+      "final_hitch_deg": [
+        0.0003702363771921759,
+        0.0007427226181222501
+      ],
+      "final_contacts": [
+        4,
+        4,
+        2
+      ],
+      "stopped": false,
+      "braking_distance_m": null,
+      "max_roll_deg": 0.0,
+      "max_articulation_deg": 0.0,
+      "max_wheel_slip": 1.0,
+      "wheel_lift_units": 2,
+      "safety_index": 68
+    }
+  ],
+  "reset_clients_after_close": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+  ]
+}
